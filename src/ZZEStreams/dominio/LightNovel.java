@@ -5,6 +5,7 @@ import java.util.Objects;
 public class LightNovel {
     private String title;
     private double price;
+    private Category category;
 
 
     public LightNovel(String title, double price) {
@@ -12,9 +13,15 @@ public class LightNovel {
         this.price = price;
     }
 
+    public LightNovel(String title, double price, Category category) {
+        this.title = title;
+        this.price = price;
+        this.category = category;
+    }
+
     @Override
     public String toString() {
-        return String.format("Title: %s | Price: %,.2f", getTitle(), getPrice());
+        return String.format("Title: %s | Price: %,.2f | Categoria: %s", getTitle(), getPrice(), getCategory());
     }
 
     @Override
@@ -35,5 +42,9 @@ public class LightNovel {
 
     public double getPrice() {
         return price;
+    }
+
+    public Category getCategory() {
+        return category;
     }
 }
