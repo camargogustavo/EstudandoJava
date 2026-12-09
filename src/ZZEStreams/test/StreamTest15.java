@@ -3,14 +3,8 @@ package ZZEStreams.test;
 import ZZEStreams.dominio.Category;
 import ZZEStreams.dominio.LightNovel;
 import ZZEStreams.dominio.Promotion;
-
 import java.util.*;
-import java.util.function.BinaryOperator;
-import java.util.function.Function;
-import java.util.stream.Collectors;
-
 import static java.util.stream.Collectors.*;
-import static java.util.stream.Collectors.groupingBy;
 
 public class StreamTest15 {
     private static List<LightNovel> lightNovels = new ArrayList<>(List.of(

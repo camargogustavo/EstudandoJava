@@ -6,6 +6,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.List;
+//Colecao trabalhacom os dados em espaço e strema trabalha com dados no tempo, trabalhando com o fluxo de dados
 
 public class StreamTest01 {
     private static List<LightNovel> lightNovels = new ArrayList<>(List.of(

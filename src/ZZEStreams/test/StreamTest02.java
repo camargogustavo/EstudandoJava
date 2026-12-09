@@ -28,5 +28,6 @@ public class StreamTest02 {
                 .collect(Collectors.toList());//aqui voce coleta e trasnforma
 
         System.out.println(titles);
+
     }
 }
